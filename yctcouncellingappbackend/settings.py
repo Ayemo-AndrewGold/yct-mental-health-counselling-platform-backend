@@ -107,7 +107,7 @@ REST_FRAMEWORK = {
 # ─────────────────────────────────────────────────────────────────────────────
 CORS_ALLOWED_ORIGINS = config(
     'CORS_ALLOWED_ORIGINS',
-    default='http://localhost:3000'
+    default='http://localhost:3000,,https://yct-mental-health-counselling-platf-omega.vercel.app'
 ).split(',')
 CORS_ALLOW_CREDENTIALS = True
 
