@@ -109,6 +109,7 @@ CORS_ALLOWED_ORIGINS = config(
     'CORS_ALLOWED_ORIGINS',
     default='http://localhost:3000'
 ).split(',')
+CORS_ALLOW_CREDENTIALS = True
 
 CORS_ALLOW_METHODS = [
     'DELETE', 'GET', 'OPTIONS', 'PATCH', 'POST', 'PUT',
@@ -121,6 +122,8 @@ CORS_ALLOW_HEADERS = [
     'origin',
     'x-requested-with',
 ]
+
+CORS_EXPOSE_HEADERS = ['Authorization']
 
 # ─────────────────────────────────────────────────────────────────────────────
 # STATIC FILES
