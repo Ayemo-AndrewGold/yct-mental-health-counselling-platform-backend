@@ -2,6 +2,7 @@ from pathlib import Path
 import os
 from decouple import config
 import dj_database_url
+from datetime import timedelta
 
 # ─────────────────────────────────────────────────────────────────────────────
 # BASE
@@ -100,6 +101,16 @@ REST_FRAMEWORK = {
     'DEFAULT_AUTHENTICATION_CLASSES': (
         'rest_framework_simplejwt.authentication.JWTAuthentication',
     ),
+}
+
+# ─────────────────────────────────────────────────────────────────────────────
+# SIMPLE JWT
+# ─────────────────────────────────────────────────────────────────────────────
+
+
+SIMPLE_JWT = {
+    'ACCESS_TOKEN_LIFETIME': timedelta(hours=24),
+    'REFRESH_TOKEN_LIFETIME': timedelta(days=7),
 }
 
 # ─────────────────────────────────────────────────────────────────────────────
