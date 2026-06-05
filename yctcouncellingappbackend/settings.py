@@ -106,8 +106,6 @@ REST_FRAMEWORK = {
 # ─────────────────────────────────────────────────────────────────────────────
 # SIMPLE JWT
 # ─────────────────────────────────────────────────────────────────────────────
-
-
 SIMPLE_JWT = {
     'ACCESS_TOKEN_LIFETIME': timedelta(hours=24),
     'REFRESH_TOKEN_LIFETIME': timedelta(days=7),
